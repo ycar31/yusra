@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yüsra ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff9ecb, #ffc0cb, #ffd6e7);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-top: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 25px #ff4da6; }
+}
+
+.message {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    font-size: 1.2em;
+}
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+
+.button {
+    background: white;
+    color: #ff4da6;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1.2em;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.1);
+    background: #ffe6f0;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 1em;
+    opacity: 0.9;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Yüsracığıma ❤️</h1>
+
+<div class="message">
+Sen benim en güzel tesadüfümsün 💖<br><br>
+Senin gözlerin, dünyadaki en sevdiğim manzara 😍<br><br>
+Kalbim her zaman seninle atıyor 💓<br><br>
+Seninle her şey daha anlamlı, daha güzel 🌸<br><br>
+Seni her geçen gün daha çok seviyorum Yüsra 💕
+</div>
+
+<button class="button" onclick="showMessage()">Bana tıkla 💌</button>
+
+<div id="hiddenMessage" class="message" style="display:none;">
+İyi ki varsın Yüsracığım ❤️<br><br>
+İyi ki benimlesin 💖<br><br>
+Sonsuza kadar sen 💍
+</div>
+
+<div class="footer">
+Aralcığın tarafından yapıldı ❤️
+</div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+
+// Kalp animasyonu
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
